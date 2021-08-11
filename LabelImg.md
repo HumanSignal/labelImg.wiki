@@ -13,7 +13,7 @@
 * To Understand how to use the tool refer-[Labelimg](https://www.youtube.com/watch?v=p0nR2YsCY_U)
 
 **Output**
-* Creates a txt file in the yolo labeling format which contains annotation corresponding to  the images which has` <object_class_number><left><top><right><bottom>`
+* Creates a txt file in the yolo labeling format which contains annotation corresponding to  the images which has` <object_class_number><x_center><y_center><width><height>`
 
 **Steps to execute**
 * Create a conda environment 
