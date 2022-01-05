@@ -6,7 +6,7 @@
 * Anaconda
 
 **Description**
-* This is a tool used for data annotation. Create new lables or show the existing lablels into the image (annotation visualization)
+* This is a tool used for data annotation. Create new lables or show the existing lablels into the image (annotation visualization).
 
 **Note**
 * If you don't know how to create an conda environment refer-[To create conda env](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#activating-an-environment)
